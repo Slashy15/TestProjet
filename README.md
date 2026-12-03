@@ -13,3 +13,5 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
 - *Facile à convertir* : peut être exporté en HTML, PDF, Word et d’autres formats.
 - Eleve B modifie
+=======
+- eleve A modifie
